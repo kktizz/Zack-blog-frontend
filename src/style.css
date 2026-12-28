@@ -1,0 +1,80 @@
+:root {
+  --brand-color: #5145a9;
+  --brand-hover: #40378a;
+
+  --blog-bg: #f7f6f4;
+  --blog-surface: #ffffff;
+  --blog-text: #25263a;
+  --blog-muted: #6e6e7b;
+  --blog-border: #e7e4e1;
+
+  --blog-radius: 16px;
+  --blog-shadow: 0 6px 24px rgba(37, 38, 58, 0.06);
+
+  --bs-primary: var(--brand-color);
+  --bs-primary-rgb: 81, 69, 169;
+
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--blog-bg);
+  color: var(--blog-text);
+
+  font-family: system-ui, "Segoe UI",
+  "Microsoft YaHei", sans-serif;
+
+  line-height: 1.65;
+}
+
+#app {
+  width: 100%;
+  min-height: 100vh;
+}
+
+h1, h2, h3 {
+  color: var(--blog-text);
+  font-weight: 700;
+}
+
+.card {
+  --bs-card-bg: var(--blog-surface);
+  --bs-card-border-radius: var(--blog-radius);
+}
+
+.shadow-sm {
+  box-shadow: var(--blog-shadow) !important;
+}
+
+.btn {
+  border-radius: 10px;
+  font-weight: 500;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--brand-color);
+  --bs-btn-border-color: var(--brand-color);
+  --bs-btn-hover-bg: var(--brand-hover);
+  --bs-btn-hover-border-color: var(--brand-hover);
+  --bs-btn-active-bg: var(--brand-hover);
+  --bs-btn-active-border-color: var(--brand-hover);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--brand-color);
+  --bs-btn-border-color: var(--brand-color);
+  --bs-btn-hover-bg: var(--brand-color);
+  --bs-btn-hover-border-color: var(--brand-color);
+}
+
+.form-control {
+  border-radius: 10px;
+  border-color: var(--blog-border);
+}
+
+.form-control:focus {
+  border-color: var(--brand-color);
+  box-shadow: 0 0 0 3px rgba(81, 69, 169, 0.12);
+}
